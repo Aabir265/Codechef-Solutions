@@ -649,6 +649,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Nested Exception Handling Demonstration": {
+        "category": "star1",
+        "date": "2026-11-28T17:09:44.220Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Remove Duplicates from Sorted List": {
         "category": "star1",
         "date": "2026-10-24T12:19:11.592Z",
@@ -829,19 +838,19 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "Programming - Nested Exception Handling Demonstration": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
-        "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-11-28T17:09:44.220Z"
+      "JKQ47 - Choose the correct option": {
+        "difficulty": "Difficulty: Medium",
+        "rating": null,
+        "stars": "2★-3★",
+        "tier": "2★-3★ Level",
+        "category": "star2_3",
+        "displayText": "Difficulty: Medium",
+        "date": "2026-11-28T17:14:48.533Z"
       }
     },
-    "solved": 93,
+    "solved": 94,
     "star1": 38,
-    "star2_3": 47,
+    "star2_3": 48,
     "star4_5": 0,
     "star6_7": 8
   }
