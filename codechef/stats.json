@@ -379,6 +379,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Coding Problem": {
+        "category": "star1",
+        "date": "2026-11-28T10:28:44.191Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Create BST from given sorted array": {
         "category": "star1",
         "date": "2026-10-20T17:30:21.186Z",
@@ -649,19 +658,19 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "Programming - Coding Problem": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
-        "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-11-28T10:28:44.191Z"
+      "JKQ12 - Choose the correct option": {
+        "difficulty": "Difficulty: Medium",
+        "rating": null,
+        "stars": "2★-3★",
+        "tier": "2★-3★ Level",
+        "category": "star2_3",
+        "displayText": "Difficulty: Medium",
+        "date": "2026-11-28T14:47:12.142Z"
       }
     },
-    "solved": 73,
+    "solved": 74,
     "star1": 33,
-    "star2_3": 34,
+    "star2_3": 35,
     "star4_5": 0,
     "star6_7": 6
   }
