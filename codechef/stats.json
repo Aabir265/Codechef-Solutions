@@ -226,6 +226,15 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
+      "JKQ27 - Choose the correct option": {
+        "category": "star1",
+        "date": "2026-11-28T16:29:47.579Z",
+        "difficulty": "Difficulty: Easy",
+        "displayText": "Difficulty: Easy",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "JKQ36 - Choose the correct option": {
         "category": "star2_3",
         "date": "2026-11-17T07:08:02.303Z",
@@ -775,20 +784,20 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "JKQ27 - Choose the correct option": {
-        "difficulty": "Difficulty: Easy",
+      "JKQ28 - Choose the correct option": {
+        "difficulty": "Difficulty: Hard",
         "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
-        "category": "star1",
-        "displayText": "Difficulty: Easy",
-        "date": "2026-11-28T16:29:47.579Z"
+        "stars": "6★-7★",
+        "tier": "6★-7★ Level",
+        "category": "star6_7",
+        "displayText": "Difficulty: Hard",
+        "date": "2026-11-28T16:32:07.138Z"
       }
     },
-    "solved": 87,
+    "solved": 88,
     "star1": 36,
     "star2_3": 44,
     "star4_5": 0,
-    "star6_7": 7
+    "star6_7": 8
   }
 }
