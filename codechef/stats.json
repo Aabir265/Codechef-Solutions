@@ -460,6 +460,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "KL10 - KL10": {
+        "category": "star2_3",
+        "date": "2026-11-28T17:24:53.333Z",
+        "difficulty": "Difficulty: Medium",
+        "displayText": "Difficulty: Medium",
+        "rating": null,
+        "stars": "2★-3★",
+        "tier": "2★-3★ Level"
+      },
       "OOPS026 - Choose the correct option": {
         "category": "star2_3",
         "date": "2026-10-20T08:26:03.619Z",
@@ -847,18 +856,18 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "KL10 - KL10": {
-        "difficulty": "Difficulty: Medium",
-        "rating": null,
-        "stars": "2★-3★",
-        "tier": "2★-3★ Level",
-        "category": "star2_3",
-        "displayText": "Difficulty: Medium",
-        "date": "2026-11-28T17:24:53.333Z"
+      "Programming - Custom Divide By Zero Exception": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
+        "category": "star1",
+        "displayText": "1 (Beginner)",
+        "date": "2026-11-28T17:41:39.907Z"
       }
     },
-    "solved": 95,
-    "star1": 38,
+    "solved": 96,
+    "star1": 39,
     "star2_3": 49,
     "star4_5": 0,
     "star6_7": 8
