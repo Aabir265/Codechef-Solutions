@@ -100,6 +100,15 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
+      "JKQ11 - Choose the correct option": {
+        "category": "star2_3",
+        "date": "2026-11-19T18:09:36.715Z",
+        "difficulty": "Difficulty: Medium",
+        "displayText": "Difficulty: Medium",
+        "rating": null,
+        "stars": "2★-3★",
+        "tier": "2★-3★ Level"
+      },
       "JKQ36 - Choose the correct option": {
         "category": "star2_3",
         "date": "2026-11-17T07:08:02.303Z",
@@ -640,18 +649,18 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "JKQ11 - Choose the correct option": {
-        "difficulty": "Difficulty: Medium",
-        "rating": null,
-        "stars": "2★-3★",
-        "tier": "2★-3★ Level",
-        "category": "star2_3",
-        "displayText": "Difficulty: Medium",
-        "date": "2026-11-19T18:09:36.715Z"
+      "Programming - Coding Problem": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
+        "category": "star1",
+        "displayText": "1 (Beginner)",
+        "date": "2026-11-28T10:28:44.191Z"
       }
     },
-    "solved": 72,
-    "star1": 32,
+    "solved": 73,
+    "star1": 33,
     "star2_3": 34,
     "star4_5": 0,
     "star6_7": 6
