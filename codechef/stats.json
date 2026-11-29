@@ -586,6 +586,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Custom Divide By Zero Exception": {
+        "category": "star1",
+        "date": "2026-11-28T17:41:39.907Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Delete a Node in BST": {
         "category": "star1",
         "date": "2026-10-22T17:21:25.598Z",
@@ -856,18 +865,18 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "Programming - Custom Divide By Zero Exception": {
+      "Programming - RAII-Based Resource Cleanup": {
         "difficulty": "1",
         "rating": 1,
         "stars": "0★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "1 (Beginner)",
-        "date": "2026-11-28T17:41:39.907Z"
+        "date": "2026-11-29T16:35:01.607Z"
       }
     },
-    "solved": 96,
-    "star1": 39,
+    "solved": 97,
+    "star1": 40,
     "star2_3": 49,
     "star4_5": 0,
     "star6_7": 8
