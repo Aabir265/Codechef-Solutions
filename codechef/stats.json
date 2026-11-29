@@ -685,6 +685,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - RAII-Based Resource Cleanup": {
+        "category": "star1",
+        "date": "2026-11-29T16:35:01.607Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Remove Duplicates from Sorted List": {
         "category": "star1",
         "date": "2026-10-24T12:19:11.592Z",
@@ -865,19 +874,19 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "Programming - RAII-Based Resource Cleanup": {
-        "difficulty": "1",
-        "rating": 1,
-        "stars": "0★",
-        "tier": "Beginner Level",
-        "category": "star1",
-        "displayText": "1 (Beginner)",
-        "date": "2026-11-29T16:35:01.607Z"
+      "KL12 - KL12": {
+        "difficulty": "Difficulty: Medium",
+        "rating": null,
+        "stars": "2★-3★",
+        "tier": "2★-3★ Level",
+        "category": "star2_3",
+        "displayText": "Difficulty: Medium",
+        "date": "2026-11-29T16:45:10.199Z"
       }
     },
-    "solved": 97,
+    "solved": 98,
     "star1": 40,
-    "star2_3": 49,
+    "star2_3": 50,
     "star4_5": 0,
     "star6_7": 8
   }
