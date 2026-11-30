@@ -469,6 +469,15 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
+      "KL12 - KL12": {
+        "category": "star2_3",
+        "date": "2026-11-29T16:45:10.199Z",
+        "difficulty": "Difficulty: Medium",
+        "displayText": "Difficulty: Medium",
+        "rating": null,
+        "stars": "2★-3★",
+        "tier": "2★-3★ Level"
+      },
       "OOPS026 - Choose the correct option": {
         "category": "star2_3",
         "date": "2026-10-20T08:26:03.619Z",
@@ -874,18 +883,18 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "KL12 - KL12": {
-        "difficulty": "Difficulty: Medium",
+      "JWHEFQ457 - Select the correct option.": {
+        "difficulty": "Difficulty: Easy",
         "rating": null,
-        "stars": "2★-3★",
-        "tier": "2★-3★ Level",
-        "category": "star2_3",
-        "displayText": "Difficulty: Medium",
-        "date": "2026-11-29T16:45:10.199Z"
+        "stars": "1★",
+        "tier": "1★ Beginner Level",
+        "category": "star1",
+        "displayText": "Difficulty: Easy",
+        "date": "2026-11-30T17:29:00.586Z"
       }
     },
-    "solved": 98,
-    "star1": 40,
+    "solved": 99,
+    "star1": 41,
     "star2_3": 50,
     "star4_5": 0,
     "star6_7": 8
