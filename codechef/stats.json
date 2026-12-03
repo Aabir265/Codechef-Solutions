@@ -694,6 +694,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Minimum Distance Between Two Nodes": {
+        "category": "star1",
+        "date": "2026-12-03T15:08:05.907Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - NGE": {
         "category": "star1",
         "date": "2026-10-26T16:55:37.005Z",
@@ -901,18 +910,18 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "Programming - Minimum Distance Between Two Nodes": {
+      "Programming - Cycle in Undirected Graph": {
         "difficulty": "1",
         "rating": 1,
         "stars": "0★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "1 (Beginner)",
-        "date": "2026-12-03T15:08:05.907Z"
+        "date": "2026-12-03T17:03:46.382Z"
       }
     },
-    "solved": 101,
-    "star1": 43,
+    "solved": 102,
+    "star1": 44,
     "star2_3": 50,
     "star4_5": 0,
     "star6_7": 8
