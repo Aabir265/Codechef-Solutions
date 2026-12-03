@@ -1,0 +1,66 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+struct Node {
+    int val;
+    Node* left;
+    Node* right;
+    Node(int v) : val(v), left(NULL), right(NULL) {}
+};
+
+void inorder(Node* root, vector<int>& arr) {
+    if(root == NULL)
+        return;
+
+    inorder(root->left, arr);
+    arr.push_back(root->val);
+    inorder(root->right, arr);
+}
+// Return true if the binary tree is a valid BST, false otherwise.
+bool isValidBST(Node* root) {
+    vector <int> arr;
+    inorder(root,arr);
+    int i=0;
+    for(int i=0;i<(arr.size()-1);i++){
+        if(arr[i+1]<=arr[i]){
+            return false;
+        }
+    }
+    return true;
+
+
+
+
+}
+
+// ===== DRIVER CODE BELOW - DO NOT EDIT (it reads the input, calls your function and prints the output) =====
+Node* readTree(int n) {
+    if (n == 1) return new Node(1);
+    unordered_map<int, Node*> nodes;
+    unordered_set<int> children;
+    vector<int> order;
+    for (int i = 0; i < n - 1; i++) {
+        int p, c;
+        char r;
+        cin >> p >> c >> r;
+        if (!nodes.count(p)) { nodes[p] = new Node(p); order.push_back(p); }
+        if (!nodes.count(c)) { nodes[c] = new Node(c); order.push_back(c); }
+        if (r == 'L') nodes[p]->left = nodes[c];
+        else nodes[p]->right = nodes[c];
+        children.insert(c);
+    }
+    for (int v : order)
+        if (!children.count(v)) return nodes[v];
+    return NULL;
+}
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    int n;
+    cin >> n;
+    Node* root = readTree(n);
+    cout << (isValidBST(root) ? "YES" : "NO") << "
+";
+    return 0;
+}
