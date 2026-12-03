@@ -460,6 +460,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "JWHEFQ457 - Select the correct option.": {
+        "category": "star1",
+        "date": "2026-11-30T17:29:00.586Z",
+        "difficulty": "Difficulty: Easy",
+        "displayText": "Difficulty: Easy",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "KL10 - KL10": {
         "category": "star2_3",
         "date": "2026-11-28T17:24:53.333Z",
@@ -883,18 +892,18 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "JWHEFQ457 - Select the correct option.": {
-        "difficulty": "Difficulty: Easy",
-        "rating": null,
-        "stars": "1★",
-        "tier": "1★ Beginner Level",
+      "Programming - Check for BST": {
+        "difficulty": "1",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level",
         "category": "star1",
-        "displayText": "Difficulty: Easy",
-        "date": "2026-11-30T17:29:00.586Z"
+        "displayText": "1 (Beginner)",
+        "date": "2026-12-03T14:07:58.346Z"
       }
     },
-    "solved": 99,
-    "star1": 41,
+    "solved": 100,
+    "star1": 42,
     "star2_3": 50,
     "star4_5": 0,
     "star6_7": 8
