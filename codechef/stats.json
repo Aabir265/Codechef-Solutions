@@ -577,6 +577,15 @@
         "stars": "0★",
         "tier": "Beginner Level"
       },
+      "Programming - Check for BST": {
+        "category": "star1",
+        "date": "2026-12-03T14:07:58.346Z",
+        "difficulty": "1",
+        "displayText": "1 (Beginner)",
+        "rating": 1,
+        "stars": "0★",
+        "tier": "Beginner Level"
+      },
       "Programming - Chef Circular Search": {
         "category": "star1",
         "date": "2026-10-25T18:13:05.476Z",
@@ -892,18 +901,18 @@
         "stars": "2★-3★",
         "tier": "2★-3★ Level"
       },
-      "Programming - Check for BST": {
+      "Programming - Minimum Distance Between Two Nodes": {
         "difficulty": "1",
         "rating": 1,
         "stars": "0★",
         "tier": "Beginner Level",
         "category": "star1",
         "displayText": "1 (Beginner)",
-        "date": "2026-12-03T14:07:58.346Z"
+        "date": "2026-12-03T15:08:05.907Z"
       }
     },
-    "solved": 100,
-    "star1": 42,
+    "solved": 101,
+    "star1": 43,
     "star2_3": 50,
     "star4_5": 0,
     "star6_7": 8
